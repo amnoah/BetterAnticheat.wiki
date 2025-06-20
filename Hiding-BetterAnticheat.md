@@ -16,7 +16,8 @@ To hide the plugin on the server, we can change its name, authors, and version t
 5. To modify the version of the plugin, change the value after `version`. It is considered standard to use [semantic versioning](https://semver.org/), which would look like `1.92.3` or `219.0.64`.
 6. To modify the authors of the plugin, change the list after `authors`. This should be written in yaml list formatting, meaning each author should be a new line, indented by two spaces, a dash, and then the author name.
 7. Do NOT modify any other values in the `plugin.yml` as those changes may break the plugin.
-8. Save the file and use it on your server.
+8. Save the file and close it. 7-Zip should ask something along the lines of "Do you want to update the file in the archive?". Select yes.
+9. Use the jar in your server.
 
 Example `plugin.yml`:
 ```yml
